@@ -1,0 +1,70 @@
+body {
+    color: white;
+    background:linear-gradient(#004646, #002a2a, black);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+    width:370dvh; height: 10dvh;
+    background-color: black;
+    border: none;
+    margin: 0 auto;
+    position: absolute;
+    border-radius: 0%;
+    top: 0px;
+    left: 0%;
+    p {
+        position: absolute;
+        top: 10px;
+        left: 20px;
+    }
+    ul {
+        position: absolute;
+        top: -20px;
+        left: 850px;
+    }
+
+}
+h1 {
+    font-size: 50px;
+    margin: 0;
+    padding: 10%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h4 {
+    font-size: 30px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div {
+    width: 700px; height: 500px;
+    background-color: aliceblue;
+    border: 10px aliceblue;
+    margin: 40px auto;
+    border-radius: 30px;
+}
+ul {
+    font-size: 30px;
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    list-style-type: none;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+p {
+    font-size: 30px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav a:hover {
+    color:aquamarine;
+}
